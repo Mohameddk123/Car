@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Full Fleet — TurkeyRide</title>
+  <meta name="description" content="Browse our full car rental fleet in Turkey. Economy, mid-range, luxury, SUV, and vans available." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚗</text></svg>" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo">
+      <span class="nav-logo-icon">🚗</span>
+      Turkey<span>Ride</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html#cars">Featured</a></li>
+      <li><a href="index.html#features">Why Us</a></li>
+      <li><a href="reviews.html">Reviews</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+      <li><a href="index.html#contact" class="nav-cta">Book Now</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-menu-close" id="mobileClose">&#10005;</button>
+  <ul class="mobile-nav-links">
+    <li><a href="index.html#cars">Featured</a></li>
+    <li><a href="index.html#features">Why Us</a></li>
+    <li><a href="reviews.html">Reviews</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+    <li><a href="index.html#contact" class="mobile-cta">Book Now</a></li>
+  </ul>
+</div>
+
+<!-- PAGE HERO -->
+<section style="min-height:38vh;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;padding-top:70px;background:#111111;">
+  <div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(249,115,22,0.06) 0%,transparent 60%);pointer-events:none;"></div>
+  <div style="text-align:center;padding:60px 20px 40px;position:relative;z-index:1;">
+    <div class="section-tag">Complete Fleet</div>
+    <h1 class="section-title" style="margin-bottom:15px;">Browse <span>All Cars</span></h1>
+    <p class="section-desc">From budget-friendly compacts to premium luxury vehicles — find the perfect car for your Turkey journey.</p>
+    <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:25px;">
+      <a href="#economy" style="background:rgba(249,115,22,0.15);color:#f97316;border:1px solid rgba(249,115,22,0.4);padding:8px 20px;border-radius:50px;font-size:0.82rem;font-weight:600;transition:all 0.3s ease;" onmouseover="this.style.background='#f97316';this.style.color='#fff'" onmouseout="this.style.background='rgba(249,115,22,0.15)';this.style.color='#f97316'">Economy</a>
+      <a href="#midrange" style="background:rgba(249,115,22,0.15);color:#f97316;border:1px solid rgba(249,115,22,0.4);padding:8px 20px;border-radius:50px;font-size:0.82rem;font-weight:600;transition:all 0.3s ease;" onmouseover="this.style.background='#f97316';this.style.color='#fff'" onmouseout="this.style.background='rgba(249,115,22,0.15)';this.style.color='#f97316'">Mid-Range</a>
+      <a href="#luxury" style="background:rgba(249,115,22,0.15);color:#f97316;border:1px solid rgba(249,115,22,0.4);padding:8px 20px;border-radius:50px;font-size:0.82rem;font-weight:600;transition:all 0.3s ease;" onmouseover="this.style.background='#f97316';this.style.color='#fff'" onmouseout="this.style.background='rgba(249,115,22,0.15)';this.style.color='#f97316'">Luxury</a>
+      <a href="#suvs" style="background:rgba(249,115,22,0.15);color:#f97316;border:1px solid rgba(249,115,22,0.4);padding:8px 20px;border-radius:50px;font-size:0.82rem;font-weight:600;transition:all 0.3s ease;" onmouseover="this.style.background='#f97316';this.style.color='#fff'" onmouseout="this.style.background='rgba(249,115,22,0.15)';this.style.color='#f97316'">SUVs</a>
+      <a href="#vans" style="background:rgba(249,115,22,0.15);color:#f97316;border:1px solid rgba(249,115,22,0.4);padding:8px 20px;border-radius:50px;font-size:0.82rem;font-weight:600;transition:all 0.3s ease;" onmouseover="this.style.background='#f97316';this.style.color='#fff'" onmouseout="this.style.background='rgba(249,115,22,0.15)';this.style.color='#f97316'">Vans</a>
+    </div>
+  </div>
+</section>
+
+<!-- ALL CARS -->
+<section class="section" style="padding-top:50px;">
+  <div class="container">
+
+    <!-- ECONOMY -->
+    <div id="economy" class="category-label fade-in">Economy — Affordable & Popular in Turkey</div>
+    <div class="cars-grid">
+
+      <div class="car-card fade-in fade-in-delay-1">
+        <div class="car-image-wrap">
+          <img src="https://images.unsplash.com/photo-1541443131876-a5fb1bb06b97?w=600&q=80&auto=format&fit=crop" alt="Renault Clio" loading="lazy" />
+          <div class="car-badge">Economy</div>
+        </div>
+        <div class="car-body">
+          <div class="car-name">Renault Clio</div>
+          <div class="car-category">City Hatchback</div>
+          <div class="car-specs">
+            <div class="spec-item"><span class="icon">👥</span> 5 Seats</div>
+            <div class="spec-item"><span class="icon">⚙️</span> Manual</div>
+            <div class="spec-item"><span class="icon">⛽</span> Petrol</div>
+            <div class="spec-item"><span class="icon">❄️</span> A/C</div>
+          </div>
+          <div class="car-footer">
+            <div class="car-price">
+              <span class="price-amount">₺800</span>
+              <span class="price-unit">per day</span>
+            </div>
+            <a href="clio.html" class="btn-card">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="car-card fade-in fade-in-delay-2">
+        <div class="car-image-wrap">
+          <img src="https://images.unsplash.com/photo-1489824904134-891ab64532f1?w=600&q=80&auto=format&fit=crop" alt="Fiat Egea" loading="lazy" />
+          <div class="car-badge">Economy</div>
+        </div>
+        <div class="car-body">
+          <div class="car-name">Fiat Egea</div>
+          <div class="car-category">Compact Sedan</div>
+          <div class="car-specs">
+            <div class="spec-item"><span class="icon">👥</span> 5 Seats</div>
+            <div class="spec-item"><span class="icon">⚙️</span> Manual/Auto</div>
+            <div class="spec-item"><span class="icon">⛽</span> Petrol</div>
+            <div class="spec-item"><span class="icon">❄️</span> A/C</div>
+          </div>
+          <div class="car-footer">
+            <div class="car-price">
+              <span class="price-amount">₺750</span>
+              <span class="price-unit">per day</span>
+            </div>
+            <a href="egea.html" class="btn-card">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="car-card fade-in fade-in-delay-3">
+        <div class="car-image-wrap">
+          <img src="https://images.unsplash.com/photo-1471479917193-f00955256257?w=600&q=80&auto=format&fit=crop" alt="Hyundai i20" loading="lazy" />
+          <div class="car-badge">Economy</div>
+        </div>
+        <div class="car-body">
+          <div class="car-name">Hyundai i20</div>
+          <div class="car-category">Subcompact Hatchback</div>
+          <div class="car-specs">
+            <div class="spec-item"><span class="icon">👥</span> 5 Seats</div>
+            <div class="spec-item"><span class="icon">⚙️</span> Automatic</div>
+            <div class="spec-item"><span class="icon">⛽</span> Petrol</div>
+            <div class="spec-item"><span class="icon">❄️</span> A/C</div>
+          </div>
+          <div class="car-footer">
+            <div class="car-price">
+              <span class="price-amount">₺850</span>
+              <span class="price-unit">per day</span>
+            </div>
+            <a href="i20.html" class="btn-card">View Details</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- MID-RANGE -->
+    <div id="midrange" class="category-label fade-in">Mid-Range — Comfort & Value</div>
+    <div class="cars-grid">
+
+      <div class="car-card fade-in fade-in-delay-1">
+        <div class="car-image-wrap">
+          <img src="https://images.unsplash.com/photo-1550355291-bbee04a92027?w=600&q=80&auto=format&fit=crop" alt="Toyota Corolla" loading="lazy" />
+          <div class="car-badge">Mid-Range</div>
+        </div>
+        <div class="car-body">
+          <div class="car-name">Toyota Corolla</div>
+          <div class="car-category">Compact Sedan</div>
+          <div class="car-specs">
+            <div class="spec-item"><span class="icon">👥</span> 5 Seats</div>
+            <div class="spec-item"><span class="icon">⚙️</span> Automatic</div>
+            <div class="spec-item"><span class="icon">⛽</span> Hybrid</div>
+            <div class="spec-item"><span class="icon">❄️</span> A/C</div>
+          </div>
+          <div class="car-footer">
+            <div class="car-price">
+              <span class="price-amount">₺1,100</span>
+              <span class="price-unit">per day</span>
+            </div>
+            <a href="corolla.html" class="btn-card">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="car-card fade-in fade-in-delay-2">
+        <div class="car-image-wrap">
+          <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=600&q=80&auto=format&fit=crop" alt="Honda Civic" loading="lazy" />
+          <div class="car-badge">Mid-Range</div>
+        </div>
+        <div class="car-body">
+          <div class="car-name">Honda Civic</div>
+          <div class="car-category">Sport Sedan</div>
+          <div class="car-specs">
+            <div class="spec-item"><span class="icon">👥</span> 5 Seats</div>
+            <div class="spec-item"><span class="icon">⚙️</span> CVT Auto</div>
+            <div class="spec-item"><span class="icon">⛽</span> Petrol</div>
+            <div class="spec-item"><span class="icon">❄️</span> A/C</div>
+          </div>
+          <div class="car-footer">
+            <div class="car-price">
+              <span class="price-amount">₺1,200</span>
+              <span class="price-unit">per day</span>
+            </div>
+            <a href="civic.html" class="btn-card">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="car-card fade-in fade-in-delay-3">
+        <div class="car-image-wrap">
+          <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=600&q=80&auto=format&fit=crop" alt="Volkswagen Passat" loading="lazy" />
+          <div class="car-badge">Mid-Range</div>
+        </div>
+        <div class="car-body">
+          <div class="car-name">Volkswagen Passat</div>
+          <div class="car-category">Executive Sedan</div>
+          <div class="car-specs">
+            <div class="spec-item"><span class="icon">👥</span> 5 Seats</div>
+            <div class="spec-item"><span class="icon">⚙️</span> DSG Auto</div>
+            <div class="spec-item"><span class="icon">⛽</span> Diesel</div>
+            <div class="spec-item"><span class="icon">❄️</span> A/C</div>
+          </div>
+          <div class="car-footer">
+            <div class="car-price">
+              <span class="price-amount">₺1,400</span>
+              <span class="price-unit">per day</span>
+            </div>
+            <a href="passat.html" class="btn-card">View Details</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- LUXURY -->
+    <div id="luxury" class="category-label fade-in">Luxury — Premium Experience</div>
+    <div class="cars-grid">
+
+      <div class="car-card fade-in fade-in-delay-1">
+        <div class="car-image-wrap">
+          <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=600&q=80&auto=format&fit=crop" alt="BMW 5 Series" loading="lazy" />
+          <div class="car-badge">Luxury</div>
+        </div>
+        <div class="car-body">
+          <div class="car-name">BMW 5 Series</div>
+          <div class="car-category">Executive Sedan</div>
+          <div class="car-specs">
+            <div class="spec-item"><span class="icon">👥</span> 5 Seats</div>
+            <div class="spec-item"><span class="icon">⚙️</span> Automatic</div>
+            <div class="spec-item"><span class="icon">⛽</span> Petrol</div>
+            <div class="spec-item"><span class="icon">🏎️</span> 252 HP</div>
+          </div>
+          <div class="car-footer">
+            <div class="car-price">
+              <span class="price-amount">₺2,500</span>
+              <span class="price-unit">per day</span>
+            </div>
+            <a href="bmw.html" class="btn-card">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="car-card fade-in fade-in-delay-2">
+        <div class="car-image-wrap">
+          <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=600&q=80&auto=format&fit=crop" alt="Mercedes E-Class" loading="lazy" />
+          <div class="car-badge">Luxury</div>
+        </div>
+        <div class="car-body">
+          <div class="car-name">Mercedes-Benz E-Class</div>
+          <div class="car-category">Luxury Sedan</div>
+          <div class="car-specs">
+            <div class="spec-item"><span class="icon">👥</span> 5 Seats</div>
+            <div class="spec-item"><span class="icon">⚙️</span> 9G-TRONIC</div>
+            <div class="spec-item"><span class="icon">⛽</span> Diesel</div>
+            <div class="spec-item"><span class="icon">🏎️</span> 194 HP</div>
+          </div>
+          <div class="car-footer">
+            <div class="car-price">
+              <span class="price-amount">₺3,200</span>
+              <span class="price-unit">per day</span>
+            </div>
+            <a href="mercedes.html" class="btn-card">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="car-card fade-in fade-in-delay-3">
+        <div class="car-image-wrap">
+          <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=600&q=80&auto=format&fit=crop" alt="Porsche 911" loading="lazy" />
+          <div class="car-badge">Sports</div>
+        </div>
+        <div class="car-body">
+          <div class="car-name">Porsche 911</div>
+          <div class="car-category">Iconic Sports Car</div>
+          <div class="car-specs">
+            <div class="spec-item"><span class="icon">👥</span> 2+2 Seats</div>
+            <div class="spec-item"><span class="icon">⚙️</span> PDK Auto</div>
+            <div class="spec-item"><span class="icon">⛽</span> Petrol</div>
+            <div class="spec-item"><span class="icon">🏎️</span> 450 HP</div>
+          </div>
+          <div class="car-footer">
+            <div class="car-price">
+              <span class="price-amount">₺5,500</span>
+              <span class="price-unit">per day</span>
+            </div>
+            <a href="porsche.html" class="btn-card">View Details</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- SUVS -->
+    <div id="suvs" class="category-label fade-in">SUVs — For Every Terrain</div>
+    <div class="cars-grid">
+
+      <div class="car-card fade-in fade-in-delay-1">
+        <div class="car-image-wrap">
+          <img src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=600&q=80&auto=format&fit=crop" alt="Nissan Qashqai" loading="lazy" />
+          <div class="car-badge">SUV</div>
+        </div>
+        <div class="car-body">
+          <div class="car-name">Nissan Qashqai</div>
+          <div class="car-category">Crossover SUV</div>
+          <div class="car-specs">
+            <div class="spec-item"><span class="icon">👥</span> 5 Seats</div>
+            <div class="spec-item"><span class="icon">⚙️</span> Automatic</div>
+            <div class="spec-item"><span class="icon">⛽</span> Petrol</div>
+            <div class="spec-item"><span class="icon">🏔️</span> AWD</div>
+          </div>
+          <div class="car-footer">
+            <div class="car-price">
+              <span class="price-amount">₺1,500</span>
+              <span class="price-unit">per day</span>
+            </div>
+            <a href="qashqai.html" class="btn-card">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="car-card fade-in fade-in-delay-2">
+        <div class="car-image-wrap">
+          <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=600&q=80&auto=format&fit=crop" alt="Hyundai Tucson" loading="lazy" />
+          <div class="car-badge">SUV</div>
+        </div>
+        <div class="car-body">
+          <div class="car-name">Hyundai Tucson</div>
+          <div class="car-category">Family SUV</div>
+          <div class="car-specs">
+            <div class="spec-item"><span class="icon">👥</span> 5 Seats</div>
+            <div class="spec-item"><span class="icon">⚙️</span> Automatic</div>
+            <div class="spec-item"><span class="icon">⛽</span> Hybrid</div>
+            <div class="spec-item"><span class="icon">🏔️</span> AWD</div>
+          </div>
+          <div class="car-footer">
+            <div class="car-price">
+              <span class="price-amount">₺1,600</span>
+              <span class="price-unit">per day</span>
+            </div>
+            <a href="tucson.html" class="btn-card">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="car-card fade-in fade-in-delay-3">
+        <div class="car-image-wrap">
+          <img src="https://images.unsplash.com/photo-1559416523-140ddc3d238c?w=600&q=80&auto=format&fit=crop" alt="Toyota RAV4" loading="lazy" />
+          <div class="car-badge">SUV</div>
+        </div>
+        <div class="car-body">
+          <div class="car-name">Toyota RAV4</div>
+          <div class="car-category">Compact SUV</div>
+          <div class="car-specs">
+            <div class="spec-item"><span class="icon">👥</span> 5 Seats</div>
+            <div class="spec-item"><span class="icon">⚙️</span> e-CVT Auto</div>
+            <div class="spec-item"><span class="icon">⛽</span> Hybrid</div>
+            <div class="spec-item"><span class="icon">🏔️</span> 4WD</div>
+          </div>
+          <div class="car-footer">
+            <div class="car-price">
+              <span class="price-amount">₺2,000</span>
+              <span class="price-unit">per day</span>
+            </div>
+            <a href="toyota.html" class="btn-card">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="car-card fade-in fade-in-delay-4">
+        <div class="car-image-wrap">
+          <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=600&q=80&auto=format&fit=crop" alt="Audi Q7" loading="lazy" />
+          <div class="car-badge">Premium SUV</div>
+        </div>
+        <div class="car-body">
+          <div class="car-name">Audi Q7</div>
+          <div class="car-category">Luxury 7-Seat SUV</div>
+          <div class="car-specs">
+            <div class="spec-item"><span class="icon">👥</span> 7 Seats</div>
+            <div class="spec-item"><span class="icon">⚙️</span> Tiptronic</div>
+            <div class="spec-item"><span class="icon">⛽</span> Diesel</div>
+            <div class="spec-item"><span class="icon">🏔️</span> Quattro</div>
+          </div>
+          <div class="car-footer">
+            <div class="car-price">
+              <span class="price-amount">₺4,000</span>
+              <span class="price-unit">per day</span>
+            </div>
+            <a href="audi.html" class="btn-card">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="car-card fade-in fade-in-delay-1">
+        <div class="car-image-wrap">
+          <img src="https://images.unsplash.com/photo-1519245659620-e859806a8d3b?w=600&q=80&auto=format&fit=crop" alt="Range Rover Sport" loading="lazy" />
+          <div class="car-badge">Elite</div>
+        </div>
+        <div class="car-body">
+          <div class="car-name">Range Rover Sport</div>
+          <div class="car-category">Elite Premium SUV</div>
+          <div class="car-specs">
+            <div class="spec-item"><span class="icon">👥</span> 5 Seats</div>
+            <div class="spec-item"><span class="icon">⚙️</span> Automatic</div>
+            <div class="spec-item"><span class="icon">⛽</span> Petrol V8</div>
+            <div class="spec-item"><span class="icon">🏔️</span> Full AWD</div>
+          </div>
+          <div class="car-footer">
+            <div class="car-price">
+              <span class="price-amount">₺4,800</span>
+              <span class="price-unit">per day</span>
+            </div>
+            <a href="rangerover.html" class="btn-card">View Details</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- VANS -->
+    <div id="vans" class="category-label fade-in">Vans & Minivans — Family & Group Travel</div>
+    <div class="cars-grid">
+
+      <div class="car-card fade-in fade-in-delay-1">
+        <div class="car-image-wrap">
+          <img src="https://images.unsplash.com/photo-1566207474742-de921626ad0c?w=600&q=80&auto=format&fit=crop" alt="Ford Transit" loading="lazy" />
+          <div class="car-badge">Van</div>
+        </div>
+        <div class="car-body">
+          <div class="car-name">Ford Transit</div>
+          <div class="car-category">Passenger Van</div>
+          <div class="car-specs">
+            <div class="spec-item"><span class="icon">👥</span> 9 Seats</div>
+            <div class="spec-item"><span class="icon">⚙️</span> Manual</div>
+            <div class="spec-item"><span class="icon">⛽</span> Diesel</div>
+            <div class="spec-item"><span class="icon">❄️</span> A/C</div>
+          </div>
+          <div class="car-footer">
+            <div class="car-price">
+              <span class="price-amount">₺1,800</span>
+              <span class="price-unit">per day</span>
+            </div>
+            <a href="transit.html" class="btn-card">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="car-card fade-in fade-in-delay-2">
+        <div class="car-image-wrap">
+          <img src="https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?w=600&q=80&auto=format&fit=crop" alt="Renault Trafic" loading="lazy" />
+          <div class="car-badge">Minivan</div>
+        </div>
+        <div class="car-body">
+          <div class="car-name">Renault Trafic</div>
+          <div class="car-category">Minivan / Group Van</div>
+          <div class="car-specs">
+            <div class="spec-item"><span class="icon">👥</span> 8 Seats</div>
+            <div class="spec-item"><span class="icon">⚙️</span> Manual</div>
+            <div class="spec-item"><span class="icon">⛽</span> Diesel</div>
+            <div class="spec-item"><span class="icon">❄️</span> A/C</div>
+          </div>
+          <div class="car-footer">
+            <div class="car-price">
+              <span class="price-amount">₺1,700</span>
+              <span class="price-unit">per day</span>
+            </div>
+            <a href="trafic.html" class="btn-card">View Details</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- CTA -->
+    <div style="text-align:center;margin-top:70px;padding:50px 30px;background:#1e1e1e;border-radius:20px;border:1px solid rgba(249,115,22,0.15);" class="fade-in">
+      <div style="font-size:2rem;margin-bottom:15px;">💬</div>
+      <h3 style="font-size:1.6rem;font-weight:700;margin-bottom:12px;">Can't find what you're looking for?</h3>
+      <p style="color:#a0a0a0;margin-bottom:25px;max-width:450px;margin-left:auto;margin-right:auto;">Contact us via WhatsApp and we'll find the perfect vehicle for your needs.</p>
+      <a href="https://wa.me/905355798871?text=Hello%2C%20I%27m%20looking%20for%20a%20specific%20car%20for%20rental%20in%20Turkey." target="_blank" style="display:inline-flex;align-items:center;gap:10px;background:#25d366;color:#fff;padding:14px 30px;border-radius:10px;font-weight:700;font-size:0.95rem;transition:all 0.3s ease;" onmouseover="this.style.background='#1da851';this.style.transform='translateY(-2px)'" onmouseout="this.style.background='#25d366';this.style.transform='translateY(0)'">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.558 4.115 1.535 5.845L0 24l6.335-1.506A11.95 11.95 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.959 0-3.807-.535-5.393-1.464l-.386-.23-4.001.952.969-3.9-.251-.4A9.953 9.953 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+        Contact on WhatsApp
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<button class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</button>
+
+<footer class="footer" style="margin-top:0;">
+  <div class="footer-bottom" style="max-width:1200px;margin:0 auto;padding:25px 20px;">
+    <p>© 2025 <span style="color:#f97316;">TurkeyRide</span>. All rights reserved.</p>
+    <a href="index.html" style="color:#f97316;font-size:0.88rem;">← Back to Homepage</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

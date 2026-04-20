@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hyundai i20 — TurkeyRide</title>
+  <meta name="description" content="Rent the Hyundai i20 in Turkey. Modern subcompact hatchback, great fuel economy." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚗</text></svg>" />
+</head>
+<body>
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo"><span class="nav-logo-icon">🚗</span>Turkey<span>Ride</span></a>
+    <ul class="nav-links">
+      <li><a href="cars.html">Our Fleet</a></li>
+      <li><a href="index.html#features">Why Us</a></li>
+      <li><a href="reviews.html">Reviews</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+      <li><a href="index.html#contact" class="nav-cta">Book Now</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-menu-close" id="mobileClose">&#10005;</button>
+  <ul class="mobile-nav-links">
+    <li><a href="cars.html">Our Fleet</a></li>
+    <li><a href="index.html#features">Why Us</a></li>
+    <li><a href="reviews.html">Reviews</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+    <li><a href="index.html#contact" class="mobile-cta">Book Now</a></li>
+  </ul>
+</div>
+
+<section class="detail-hero">
+  <img class="detail-hero-bg" src="https://images.unsplash.com/photo-1471479917193-f00955256257?w=1400&q=80&auto=format&fit=crop" alt="Hyundai i20" />
+  <div class="detail-hero-overlay"></div>
+  <div class="detail-hero-content">
+    <a href="cars.html" class="back-btn">← Back to Fleet</a>
+    <div class="detail-title">Hyundai i20</div>
+    <div class="detail-category">Economy Subcompact Hatchback • ₺850 / day</div>
+  </div>
+</section>
+
+<div class="detail-content">
+  <div class="detail-info fade-in">
+    <h2>About This Vehicle</h2>
+    <p>The Hyundai i20 is a modern, stylish subcompact that punches well above its price class. With a bold exterior design, a feature-rich interior, and Hyundai's legendary reliability, the i20 is the ideal city car for travellers exploring Turkey's urban landscapes. Its compact dimensions make parking effortless, while the peppy engine ensures you're never short of power.</p>
+    <p>Equipped with a 10.25-inch touchscreen, wireless smartphone mirroring, and a comprehensive suite of safety features, the latest i20 feels remarkably premium for its segment. Perfect for solo travellers, couples, or small families on a budget.</p>
+    <h2>Specifications</h2>
+    <div class="specs-grid">
+      <div class="spec-box"><span class="spec-box-icon">👥</span><div class="spec-box-info"><strong>5 Seats</strong><span>Passenger Capacity</span></div></div>
+      <div class="spec-box"><span class="spec-box-icon">⚙️</span><div class="spec-box-info"><strong>iMT / DCT Auto</strong><span>Transmission</span></div></div>
+      <div class="spec-box"><span class="spec-box-icon">⛽</span><div class="spec-box-info"><strong>Petrol</strong><span>Fuel Type</span></div></div>
+      <div class="spec-box"><span class="spec-box-icon">🏎️</span><div class="spec-box-info"><strong>100 HP Turbo</strong><span>Engine Power</span></div></div>
+      <div class="spec-box"><span class="spec-box-icon">📱</span><div class="spec-box-info"><strong>10.25" Screen</strong><span>Infotainment</span></div></div>
+      <div class="spec-box"><span class="spec-box-icon">❄️</span><div class="spec-box-info"><strong>Auto Climate</strong><span>Air Conditioning</span></div></div>
+      <div class="spec-box"><span class="spec-box-icon">🛡️</span><div class="spec-box-info"><strong>Full Insurance</strong><span>Coverage Included</span></div></div>
+      <div class="spec-box"><span class="spec-box-icon">📍</span><div class="spec-box-info"><strong>Free Delivery</strong><span>Hotel / Airport</span></div></div>
+    </div>
+    <div class="price-highlight">
+      <div>
+        <div style="font-size:0.88rem;color:#a0a0a0;margin-bottom:4px;">Daily Rate</div>
+        <div class="amount">₺850</div>
+        <div class="unit">per day (incl. insurance)</div>
+      </div>
+      <div style="text-align:right;">
+        <div style="font-size:0.82rem;color:#a0a0a0;">Weekly Rate</div>
+        <div style="font-size:1.4rem;font-weight:700;color:#fff;">₺5,100</div>
+        <div style="font-size:0.78rem;color:#777;">save ₺850</div>
+      </div>
+    </div>
+  </div>
+  <div class="booking-form-wrap fade-in fade-in-delay-2">
+    <h3>Book This Car</h3>
+    <p>Fill in your details and we'll confirm via WhatsApp instantly.</p>
+    <input type="hidden" id="carName" value="Hyundai i20" />
+    <form id="bookingForm" novalidate>
+      <div class="form-group"><label for="name">Full Name *</label><input type="text" id="name" placeholder="Your full name" required /></div>
+      <div class="form-group"><label for="phone">Phone Number *</label><input type="tel" id="phone" placeholder="+90 5XX XXX XXXX" required /></div>
+      <div class="form-row">
+        <div class="form-group"><label for="pickup">Pickup Date *</label><input type="date" id="pickup" required /></div>
+        <div class="form-group"><label for="return">Return Date *</label><input type="date" id="return" required /></div>
+      </div>
+      <div class="form-group"><label for="message">Additional Notes</label><textarea id="message" placeholder="Pickup location, special requests..."></textarea></div>
+      <button type="submit" class="btn-whatsapp">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.558 4.115 1.535 5.845L0 24l6.335-1.506A11.95 11.95 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.959 0-3.807-.535-5.393-1.464l-.386-.23-4.001.952.969-3.9-.251-.4A9.953 9.953 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+        Book via WhatsApp
+      </button>
+    </form>
+  </div>
+</div>
+
+<button class="scroll-top" id="scrollTop">↑</button>
+<footer class="footer" style="margin-top:0;"><div class="footer-bottom" style="max-width:1200px;margin:0 auto;padding:25px 20px;"><p>© 2025 <span style="color:#f97316;">TurkeyRide</span>. All rights reserved.</p><a href="cars.html" style="color:#f97316;font-size:0.88rem;">← Back to Fleet</a></div></footer>
+<script src="script.js"></script>
+</body>
+</html>

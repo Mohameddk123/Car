@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TurkeyRide — Premium Car Rental in Turkey</title>
+  <meta name="description" content="Rent luxury and premium cars in Turkey. Best prices, modern fleet, 24/7 support." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚗</text></svg>" />
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo">
+      <span class="nav-logo-icon">🚗</span>
+      Turkey<span>Ride</span>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#cars">Our Fleet</a></li>
+      <li><a href="#features">Why Us</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#cars" class="nav-cta">Book Now</a></li>
+    </ul>
+
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ===== MOBILE MENU ===== -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-menu-close" id="mobileClose" aria-label="Close menu">&#10005;</button>
+  <ul class="mobile-nav-links">
+    <li><a href="#cars">Our Fleet</a></li>
+    <li><a href="#features">Why Us</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#cars" class="mobile-cta">Book Now</a></li>
+  </ul>
+</div>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <img
+    class="hero-bg"
+    src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1600&q=80&auto=format&fit=crop"
+    alt="Luxury car on road in Turkey"
+    loading="eager"
+  />
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-badge">🇹🇷 Premium Car Rental Turkey</div>
+    <h1 class="hero-title">
+      Rent Your <span>Perfect Car</span><br />in Turkey
+    </h1>
+    <p class="hero-subtitle">
+      Experience the freedom of the road with our premium fleet.
+      Luxury, comfort, and reliability — wherever you go in Turkey.
+    </p>
+    <div class="hero-buttons">
+      <a href="#cars" class="btn-primary">🚀 Browse Fleet</a>
+      <a href="#contact" class="btn-secondary">📞 Contact Us</a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-number">50+</span>
+        <span class="stat-label">Vehicles</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">5K+</span>
+        <span class="stat-label">Happy Clients</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">24/7</span>
+        <span class="stat-label">Support</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">10+</span>
+        <span class="stat-label">Cities</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CAR LISTINGS ===== -->
+<section class="section" id="cars">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-tag">Our Fleet</div>
+      <h2 class="section-title">Choose Your <span>Dream Car</span></h2>
+      <p class="section-desc">From sleek sedans to powerful SUVs — pick the car that matches your journey.</p>
+    </div>
+
+    <div class="cars-grid">
+
+      <!-- BMW -->
+      <div class="car-card fade-in fade-in-delay-1">
+        <div class="car-image-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=600&q=80&auto=format&fit=crop"
+            alt="BMW 5 Series"
+            loading="lazy"
+          />
+          <div class="car-badge">Popular</div>
+        </div>
+        <div class="car-body">
+          <div class="car-name">BMW 5 Series</div>
+          <div class="car-category">Executive Sedan</div>
+          <div class="car-specs">
+            <div class="spec-item"><span class="icon">👥</span> 5 Seats</div>
+            <div class="spec-item"><span class="icon">⚙️</span> Automatic</div>
+            <div class="spec-item"><span class="icon">⛽</span> Petrol</div>
+            <div class="spec-item"><span class="icon">❄️</span> A/C</div>
+          </div>
+          <div class="car-footer">
+            <div class="car-price">
+              <span class="price-amount">₺2,500</span>
+              <span class="price-unit">per day</span>
+            </div>
+            <a href="bmw.html" class="btn-card">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mercedes -->
+      <div class="car-card fade-in fade-in-delay-2">
+        <div class="car-image-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=600&q=80&auto=format&fit=crop"
+            alt="Mercedes-Benz E-Class"
+            loading="lazy"
+          />
+          <div class="car-badge">Luxury</div>
+        </div>
+        <div class="car-body">
+          <div class="car-name">Mercedes-Benz E-Class</div>
+          <div class="car-category">Luxury Sedan</div>
+          <div class="car-specs">
+            <div class="spec-item"><span class="icon">👥</span> 5 Seats</div>
+            <div class="spec-item"><span class="icon">⚙️</span> Automatic</div>
+            <div class="spec-item"><span class="icon">⛽</span> Diesel</div>
+            <div class="spec-item"><span class="icon">❄️</span> A/C</div>
+          </div>
+          <div class="car-footer">
+            <div class="car-price">
+              <span class="price-amount">₺3,200</span>
+              <span class="price-unit">per day</span>
+            </div>
+            <a href="mercedes.html" class="btn-card">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Toyota RAV4 -->
+      <div class="car-card fade-in fade-in-delay-3">
+        <div class="car-image-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1559416523-140ddc3d238c?w=600&q=80&auto=format&fit=crop"
+            alt="Toyota RAV4 SUV"
+            loading="lazy"
+          />
+          <div class="car-badge">SUV</div>
+        </div>
+        <div class="car-body">
+          <div class="car-name">Toyota RAV4</div>
+          <div class="car-category">Compact SUV</div>
+          <div class="car-specs">
+            <div class="spec-item"><span class="icon">👥</span> 5 Seats</div>
+            <div class="spec-item"><span class="icon">⚙️</span> Automatic</div>
+            <div class="spec-item"><span class="icon">⛽</span> Hybrid</div>
+            <div class="spec-item"><span class="icon">🏔️</span> 4WD</div>
+          </div>
+          <div class="car-footer">
+            <div class="car-price">
+              <span class="price-amount">₺2,000</span>
+              <span class="price-unit">per day</span>
+            </div>
+            <a href="toyota.html" class="btn-card">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Porsche -->
+      <div class="car-card fade-in fade-in-delay-4">
+        <div class="car-image-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=600&q=80&auto=format&fit=crop"
+            alt="Porsche 911"
+            loading="lazy"
+          />
+          <div class="car-badge">Sports</div>
+        </div>
+        <div class="car-body">
+          <div class="car-name">Porsche 911</div>
+          <div class="car-category">Sports Car</div>
+          <div class="car-specs">
+            <div class="spec-item"><span class="icon">👥</span> 2 Seats</div>
+            <div class="spec-item"><span class="icon">⚙️</span> PDK Auto</div>
+            <div class="spec-item"><span class="icon">⛽</span> Petrol</div>
+            <div class="spec-item"><span class="icon">🏎️</span> 450 HP</div>
+          </div>
+          <div class="car-footer">
+            <div class="car-price">
+              <span class="price-amount">₺5,500</span>
+              <span class="price-unit">per day</span>
+            </div>
+            <a href="porsche.html" class="btn-card">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Audi -->
+      <div class="car-card fade-in fade-in-delay-1">
+        <div class="car-image-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=600&q=80&auto=format&fit=crop"
+            alt="Audi Q7"
+            loading="lazy"
+          />
+          <div class="car-badge">Premium</div>
+        </div>
+        <div class="car-body">
+          <div class="car-name">Audi Q7</div>
+          <div class="car-category">Luxury SUV</div>
+          <div class="car-specs">
+            <div class="spec-item"><span class="icon">👥</span> 7 Seats</div>
+            <div class="spec-item"><span class="icon">⚙️</span> Automatic</div>
+            <div class="spec-item"><span class="icon">⛽</span> Diesel</div>
+            <div class="spec-item"><span class="icon">🏔️</span> Quattro</div>
+          </div>
+          <div class="car-footer">
+            <div class="car-price">
+              <span class="price-amount">₺4,000</span>
+              <span class="price-unit">per day</span>
+            </div>
+            <a href="audi.html" class="btn-card">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Range Rover -->
+      <div class="car-card fade-in fade-in-delay-2">
+        <div class="car-image-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1519245659620-e859806a8d3b?w=600&q=80&auto=format&fit=crop"
+            alt="Range Rover Sport"
+            loading="lazy"
+          />
+          <div class="car-badge">Elite</div>
+        </div>
+        <div class="car-body">
+          <div class="car-name">Range Rover Sport</div>
+          <div class="car-category">Premium SUV</div>
+          <div class="car-specs">
+            <div class="spec-item"><span class="icon">👥</span> 5 Seats</div>
+            <div class="spec-item"><span class="icon">⚙️</span> Automatic</div>
+            <div class="spec-item"><span class="icon">⛽</span> Petrol</div>
+            <div class="spec-item"><span class="icon">🏔️</span> AWD</div>
+          </div>
+          <div class="car-footer">
+            <div class="car-price">
+              <span class="price-amount">₺4,800</span>
+              <span class="price-unit">per day</span>
+            </div>
+            <a href="rangerover.html" class="btn-card">View Details</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="section-discover fade-in">
+      <a href="cars.html" class="btn-discover">Discover More Cars &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FEATURES ===== -->
+<section class="section section-alt" id="features">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-tag">Why Choose Us</div>
+      <h2 class="section-title">The <span>TurkeyRide</span> Advantage</h2>
+      <p class="section-desc">We go beyond just car rental — we deliver an experience you'll remember.</p>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-card fade-in fade-in-delay-1">
+        <span class="feature-icon">🛡️</span>
+        <h3 class="feature-title">Full Insurance</h3>
+        <p class="feature-desc">All vehicles come with comprehensive insurance coverage so you can drive with confidence.</p>
+      </div>
+      <div class="feature-card fade-in fade-in-delay-2">
+        <span class="feature-icon">📍</span>
+        <h3 class="feature-title">Free Delivery</h3>
+        <p class="feature-desc">We deliver your car to your hotel, airport, or any location across Turkey at no extra charge.</p>
+      </div>
+      <div class="feature-card fade-in fade-in-delay-3">
+        <span class="feature-icon">⏰</span>
+        <h3 class="feature-title">24/7 Support</h3>
+        <p class="feature-desc">Round-the-clock customer service via WhatsApp. We're always here when you need us.</p>
+      </div>
+      <div class="feature-card fade-in fade-in-delay-4">
+        <span class="feature-icon">✨</span>
+        <h3 class="feature-title">Clean & Sanitized</h3>
+        <p class="feature-desc">Every car is thoroughly cleaned, sanitized, and inspected before your rental begins.</p>
+      </div>
+      <div class="feature-card fade-in fade-in-delay-1">
+        <span class="feature-icon">💳</span>
+        <h3 class="feature-title">Flexible Payment</h3>
+        <p class="feature-desc">Pay in Turkish Lira, Euro, or USD. Multiple payment options available for your convenience.</p>
+      </div>
+      <div class="feature-card fade-in fade-in-delay-2">
+        <span class="feature-icon">🚀</span>
+        <h3 class="feature-title">Instant Booking</h3>
+        <p class="feature-desc">Book your car in minutes via WhatsApp. No paperwork, no hassle — just drive.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="section" id="testimonials">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-tag">Reviews</div>
+      <h2 class="section-title">What Our <span>Clients Say</span></h2>
+      <p class="section-desc">Thousands of satisfied customers across Turkey trust TurkeyRide.</p>
+    </div>
+
+    <div class="testimonials-grid">
+      <div class="testimonial-card fade-in fade-in-delay-1">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Incredible service! The BMW was spotless and delivered right to our hotel in Istanbul. Will definitely use again on our next trip to Turkey."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">A</div>
+          <div>
+            <div class="author-name">Ahmed Al-Rashidi</div>
+            <div class="author-location">Dubai, UAE</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card fade-in fade-in-delay-2">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Rented the Range Rover for a week trip from Istanbul to Cappadocia. Perfect condition, amazing support via WhatsApp. Highly recommend!"</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">S</div>
+          <div>
+            <div class="author-name">Sarah Johnson</div>
+            <div class="author-location">London, UK</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card fade-in fade-in-delay-3">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Best car rental experience in Turkey. The Mercedes was luxurious and the price was very reasonable. The booking via WhatsApp was so easy!"</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">M</div>
+          <div>
+            <div class="author-name">Mohammed Khalid</div>
+            <div class="author-location">Riyadh, KSA</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-discover fade-in">
+      <a href="reviews.html" class="btn-discover">Discover More Reviews &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="section section-alt" id="contact">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-tag">Get In Touch</div>
+      <h2 class="section-title">Contact <span>Us</span></h2>
+      <p class="section-desc">Have questions? We're available 24/7 to help you plan your perfect drive.</p>
+    </div>
+
+    <div class="contact-wrapper fade-in">
+      <div class="contact-info">
+        <h3>We're Here For You</h3>
+        <p>Whether you need help choosing the right car or want to make a booking, our team is ready to assist you anytime. Reach us via WhatsApp for the fastest response.</p>
+
+        <div class="contact-item">
+          <div class="contact-icon">📱</div>
+          <div class="contact-text">
+            <strong>WhatsApp</strong>
+            <span>+90 535 579 8871</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div class="contact-text">
+            <strong>Location</strong>
+            <span>Istanbul, Ankara, Antalya, Turkey</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">⏰</div>
+          <div class="contact-text">
+            <strong>Working Hours</strong>
+            <span>24/7 — Always available</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">✈️</div>
+          <div class="contact-text">
+            <strong>Airport Pickup</strong>
+            <span>IST, SAW, AYT, ESB airports</span>
+          </div>
+        </div>
+
+        <a
+          href="https://wa.me/905355798871?text=Hello%2C%20I%27d%20like%20to%20inquire%20about%20car%20rental%20in%20Turkey."
+          target="_blank"
+          style="display:inline-flex;align-items:center;gap:10px;background:#25d366;color:#fff;padding:14px 28px;border-radius:10px;font-weight:700;font-size:0.95rem;margin-top:20px;box-shadow:0 4px 15px rgba(37,211,102,0.3);transition:all 0.3s ease;"
+          onmouseover="this.style.background='#1da851';this.style.transform='translateY(-2px)'"
+          onmouseout="this.style.background='#25d366';this.style.transform='translateY(0)'"
+        >
+          💬 Chat on WhatsApp
+        </a>
+      </div>
+
+      <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:20px;overflow:hidden;">
+        <img
+          src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=600&q=80&auto=format&fit=crop"
+          alt="Car rental service"
+          style="width:100%;height:100%;object-fit:cover;min-height:350px;"
+          loading="lazy"
+        />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="nav-logo" style="font-size:1.4rem;">
+        <span class="nav-logo-icon">🚗</span>
+        Turkey<span>Ride</span>
+      </a>
+      <p>Premium car rental service across Turkey. Luxury fleet, competitive prices, and unmatched customer care — available 24/7 via WhatsApp.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Our Fleet</h4>
+      <ul>
+        <li><a href="bmw.html">BMW 5 Series</a></li>
+        <li><a href="mercedes.html">Mercedes E-Class</a></li>
+        <li><a href="toyota.html">Toyota RAV4</a></li>
+        <li><a href="porsche.html">Porsche 911</a></li>
+        <li><a href="audi.html">Audi Q7</a></li>
+        <li><a href="rangerover.html">Range Rover Sport</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="cars.html">All Cars</a></li>
+        <li><a href="reviews.html">All Reviews</a></li>
+        <li><a href="#features">Why Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Cities</h4>
+      <ul>
+        <li><a href="#cars">Istanbul</a></li>
+        <li><a href="#cars">Ankara</a></li>
+        <li><a href="#cars">Antalya</a></li>
+        <li><a href="#cars">Izmir</a></li>
+        <li><a href="#cars">Bodrum</a></li>
+        <li><a href="#cars">Cappadocia</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 <span>TurkeyRide</span>. All rights reserved.</p>
+    <p>Made with ❤️ for travelers in <span>Turkey</span></p>
+  </div>
+</footer>
+
+<!-- ===== SCROLL TO TOP ===== -->
+<button class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
